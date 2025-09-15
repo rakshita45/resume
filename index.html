@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Profile of Rakshita N Patil — CSE student at SKSVMACET. View Resume, Bio‑Data, ." />
+  <title>Home — Rakshita N Patil</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent: #f39c12;
+      --accent-light: #f5b041;
+      --bg-gradient-start: #1f1c2c;
+      --bg-gradient-end: #928dab;
+      --card-bg: rgba(255, 255, 255, 0.1);
+      --glass-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+      --max-width: 1000px;
+      --transition-speed: 0.3s;
+      --font-heading: 'Montserrat', sans-serif;
+      --font-body: 'Lora', serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: linear-gradient(135deg, var(--bg-gradient-start), var(--bg-gradient-end));
+      color: #eee;
+      min-height: 100vh;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      background: rgba(20, 20, 30, 0.85);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    }
+
+    .brand {
+      font-family: var(--font-heading);
+      font-size: 1.8rem;
+      color: var(--accent-light);
+      font-weight: 700;
+      letter-spacing: 1px;
+      cursor: default;
+    }
+
+    nav a {
+      font-family: var(--font-heading);
+      color: #ddd;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 6px;
+      transition: background-color var(--transition-speed), color var(--transition-speed);
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #fff;
+      background-color: var(--accent);
+    }
+
+    main {
+      flex: 1 0 auto;
+      width: 90%;
+      max-width: var(--max-width);
+      margin: 48px auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .card {
+      background: var(--card-bg);
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: var(--glass-shadow);
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero {
+      max-width: 600px;
+    }
+
+    h1 {
+      font-family: var(--font-heading);
+      color: var(--accent-light);
+      font-size: 2.6rem;
+      margin-bottom: 16px;
+      transition: color var(--transition-speed);
+    }
+
+    h1:hover {
+      color: var(--accent);
+    }
+
+    p.lead {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      margin-bottom: 24px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      font-family: var(--font-heading);
+      display: inline-block;
+      padding: 12px 24px;
+      background: var(--accent);
+      color: #fff;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: transform var(--transition-speed), box-shadow var(--transition-speed), background-color var(--transition-speed);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+      background-color: var(--accent-light);
+    }
+
+    .btn.secondary {
+      background: transparent;
+      border: 2px solid var(--accent-light);
+      color: var(--accent-light);
+    }
+
+    .btn.secondary:hover {
+      background-color: var(--accent-light);
+      color: #222;
+    }
+
+    .profile-card {
+      margin-top: 32px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      text-align: center;
+      max-width: 240px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.4);
+      transition: background-color var(--transition-speed), transform var(--transition-speed);
+    }
+
+    .profile-card:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: scale(1.05);
+    }
+
+    .profile-card img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 16px;
+      border: 4px solid var(--accent);
+    }
+
+    .profile-card p {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      color: #f0f0f0;
+      opacity: 0.9;
+    }
+
+    footer {
+      padding: 20px 24px;
+      background: rgba(20, 20, 30, 0.85);
+      text-align: center;
+      font-size: 0.95rem;
+      color: #ccc;
+      flex-shrink: 0;
+    }
+
+    footer a {
+      color: var(--accent-light);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive Layout */
+    @media (min-width: 900px) {
+      .card {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        text-align: left;
+      }
+
+      .hero {
+        max-width: 60%;
+      }
+
+      .profile-card {
+        margin-top: 0;
+      }
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .lead {
+        font-size: 1.1rem;
+      }
+
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+
+      .actions {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .profile-card {
+        max-width: 200px;
+      }
+    }
+
+    /* Simple fade-in animation for main content */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .card {
+      animation: fadeInUp 0.8s ease-out;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Rakshita N Patil</div>
+    <nav aria-label="Main navigation">
+      <a href="index.html" class="active">Home</a>
+      <a href="biodata.html">Bio‑Data</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card" role="region" aria-labelledby="welcome">
+      <div class="hero">
+        <h1 id="welcome"> I’m Rakshita</h1>
+        <p class="lead">A CSE student at SKSVMACET with a passion for Web . Explore my work, bio‑data, resume.</p>
+
+        <div class="actions">
+          <a class="btn" href="biodata.html">View biodata</a>
+          <a class="btn secondary" href="resume.html">View Resume</a>
+        </div>
+      </div>
+
+      <div class="profile-card">
+        <img src="C:\Users\Rakshita Patil\Pictures\WhatsApp Image 2024-10-12 at 12.23.02 PM.jpeg" alt="Profile photo of rakshita" />
+        <p><strong>Rakshita N Patil</strong></p>
+        <p>B.E in Computer Science & Engineering</p>
+        <p>CGPA: 8</p>
+        <p>Email: <a href="mailto:patilrakshita365@gmail.com" style="color: #fff; text-decoration: underline;">patilrakshita365@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Rakshita • Byadagi, Haveri • 
+    <a href="mailto:patilrakshita365@gmail.com">patilrakshita365@gmail.com</a>
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Highlight current nav link
+      const navLinks = document.querySelectorAll('nav a');
+      const file = location.pathname.split('/').pop() || 'index.html';
+      navLinks.forEach(a => {
+        if (a.getAttribute('href') === file) {
+          a.classList.add('active');
+        }
+      });
+
+      // Accessibility: allow keyboard focus styles
+      document.body.addEventListener('keydown', (e) => {
+        if (e.key === 'Tab') {
+          document.body.classList.add('user-is-tabbing');
+        }
+      });
+
+      document.body.addEventListener('mousedown', () => {
+        document.body.classList.remove('user-is-tabbing');
+      });
+    });
+  </script>
+</body>
+</html>

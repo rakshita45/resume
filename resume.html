@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Resume — Rakshita N Patil</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent: #111111;
+      --accent-2: #0b0b0b;
+      --card-bg: rgba(255, 255, 255, 0.05);
+      --max-width: 1100px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Poppins", system-ui, Arial;
+      background: linear-gradient(135deg, #b8c1d3, #0b6d94);
+      color: #f0f0f0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      background: rgba(0,0,0,0.65);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .brand {
+      color: var(--accent-2);
+      font-weight: 700;
+      font-size: 1.3rem;
+    }
+
+    nav a {
+      color: #f0f0f0;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    main {
+      width: 92%;
+      max-width: var(--max-width);
+      margin: 28px auto;
+      flex: 1;
+    }
+
+    .resume-card {
+      background: var(--card-bg);
+      padding: 26px;
+      border-radius: 14px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(6px);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 22px;
+    }
+
+    .profile {
+      padding: 12px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), transparent);
+    }
+
+    .profile h3 {
+      margin: 8px 0 4px;
+      color: var(--accent-2);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      margin: 6px 6px 0 0;
+      font-size: 0.9rem;
+    }
+
+    h1 {
+      color: var(--accent-2);
+      margin: 0 0 12px;
+      font-size: 1.8rem;
+    }
+
+    h2 {
+      color: var(--accent);
+      margin: 16px 0 8px;
+      font-size: 1.15rem;
+    }
+
+    p, li {
+      color: #ddd;
+      line-height: 1.6;
+    }
+
+    ul {
+      margin: 8px 0 18px 18px;
+    }
+
+    .contact a {
+      color: var(--accent-2);
+      text-decoration: none;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.65);
+      padding: 12px 20px;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+
+    @media (max-width: 880px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Rakshita Patil</div>
+    <nav aria-label="main-nav">
+      <a href="index.html">Home</a>
+      <a href="biodata.html">Bio-Data</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="resume-card" aria-labelledby="resumeTitle">
+      <h1 id="resumeTitle">Resume</h1>
+      <div class="grid">
+        <!-- Left / Profile -->
+        <aside class="profile" aria-label="profile">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div style="width:84px;height:84px;background:linear-gradient(135deg,#00bfa5,#009688);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.4rem;color:white;">CS</div>
+            <div>
+              <h3>Rakshita patil</h3>
+              <div style="font-size:0.95rem; opacity:0.9">B.E (CSE) — SKSVMACET</div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px">
+            <strong>Contact</strong>
+            <p class="contact" style="margin:6px 0 0">
+              <a href="tel:+916366184580">+91 6366184580</a><br>
+              <a href="mailto:patilrakshita365@gmail.com">patilrakshita365@gmail.com</a><br>
+              Byadagi, Haveri
+            </p>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Skills</strong>
+            <div style="margin-top:8px">
+              <span class="pill">C</span>
+              <span class="pill">Python</span>
+              <span class="pill">Operating Systems</span>
+              <span class="pill">Problem Solving</span>
+              <span class="pill">Time Management</span>
+            </div>
+          </div>
+
+          <div style="margin-top:12px">
+            <strong>Certificates</strong>
+            <ul style="margin:8px 0 0 18px">
+              <li>Python</li>
+              <li>html </li>
+              <li>java</li>
+              <li>C Programming</li>
+            </ul>
+          </div>
+        </aside>
+
+        <!-- Right / Details -->
+        <div>
+          <h2>Career Objective</h2>
+          <p>To apply my computer skills and gain practical experience while contributing to real-world projects.</p>
+
+          <h2>Education</h2>
+          <ul>
+            <li><strong>B.E (CSE)</strong>, SKSVMACET — CGPA: 8</li>
+            <li><strong>PUC (PCMB)</strong>, GH PU College, haveri — 80%</li>
+            <li><strong>SSLC</strong>, lions School — 96%</li>
+          </ul>
+
+          <h2>Projects</h2>
+          <ul>
+            <li><strong>student database Management System</strong> — HTML, CSS</li>
+            <li><strong>Simple Calculator</strong> — HTML, CSS, JavaScript</li>
+            <li><strong>time table </strong> — HTML, CSS, JavaScript</li>
+          </ul>
+
+          <h2>Additional Info</h2>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/rakshita-n-patil-4963162a2" target="_blank" rel="noopener" class="contact">linkedin.com/in/rakshita-patil</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Rakshita Patil • <a class="contact" href="mailto:patilrakshita365@gmail.com">patilrakshita365@gmail.com</a></footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Hover effect
+      const title = document.getElementById('resumeTitle');
+      if (title) {
+        title.addEventListener('mouseenter', () => title.style.color = '#ffd600');
+        title.addEventListener('mouseleave', () => title.style.color = '');
+      }
+      // Highlight current nav link
+      const navs = document.querySelectorAll('nav a');
+      const f = location.pathname.split('/').pop() || 'index.html';
+      navs.forEach(a => {
+        if (a.getAttribute('href') === f) a.style.color = 'var(--accent)';
+      });
+    });
+  </script>
+</body>
+</html>
